@@ -4,6 +4,8 @@
 		<!-- macOS (Mac Catalyst) and iOS build on a Mac; Windows builds on Windows. -->
 		<TargetFrameworks Condition="!$([MSBuild]::IsOSPlatform('linux'))">net10.0-maccatalyst;net10.0-ios</TargetFrameworks>
 		<TargetFrameworks Condition="$([MSBuild]::IsOSPlatform('windows'))">$(TargetFrameworks);net10.0-windows10.0.19041.0</TargetFrameworks>
+		<!-- CI builds one platform per runner: -p:AppTfm=<tfm> so restore only needs that platform's workload. -->
+		<TargetFrameworks Condition="'$(AppTfm)' != ''">$(AppTfm)</TargetFrameworks>
 
 		<OutputType>Exe</OutputType>
 		<RootNamespace>StockReport.App</RootNamespace>
