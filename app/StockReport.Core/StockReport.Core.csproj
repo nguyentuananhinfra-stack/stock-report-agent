@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>StockReport.Core</RootNamespace>
+    <!-- Trimming/AOT friendly JSON on iOS. -->
+    <JsonSerializerIsReflectionEnabledByDefault>true</JsonSerializerIsReflectionEnabledByDefault>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Keyless providers copied from BeanBot's catalog by tools/sync_beanbot_catalog.py -->
+    <EmbeddedResource Include="Resources\keyless-catalog.json" LogicalName="keyless-catalog.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="StockReport.Core.Tests" />
+  </ItemGroup>
+
+</Project>

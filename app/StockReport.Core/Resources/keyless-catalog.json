@@ -1,0 +1,6248 @@
+{
+ "source": "BeanBot cloud-providers.json",
+ "generatedAt": "2026-11-14",
+ "providers": [
+  {
+   "id": "opencode",
+   "name": "OpenCode Zen",
+   "baseUrl": "https://opencode.ai/zen/v1",
+   "keylessModelFilter": {
+    "include": "(-free|^big-pickle)$"
+   },
+   "modelFilter": null,
+   "models": [
+    {
+     "id": "gemini-4-hydrogen",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-11-12"
+    },
+    {
+     "id": "gemini-4-carbon",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-11-10"
+    },
+    {
+     "id": "muse-ember-1.0",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-11-09"
+    },
+    {
+     "id": "claude-fable-5-2",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-11-09"
+    },
+    {
+     "id": "iceman-free",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-11-06"
+    },
+    {
+     "id": "inkling-2-small-free",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-11-05"
+    },
+    {
+     "id": "crouton-alpha-free",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-11-03"
+    },
+    {
+     "id": "pulse-alpha-free",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-11-02"
+    },
+    {
+     "id": "longcat-2.5-free",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-11-02"
+    },
+    {
+     "id": "mistral-large-4",
+     "context": 1048576,
+     "modalities": [
+      "vision",
+      "reasoning"
+     ],
+     "score": 66,
+     "released": "2026-10-29"
+    },
+    {
+     "id": "flint-40b-free",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-10-21"
+    },
+    {
+     "id": "minimax-m3.1-flash-free",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-10-19"
+    },
+    {
+     "id": "deepseek-v4.1-flash",
+     "context": 1000000,
+     "modalities": [
+      "vision",
+      "reasoning"
+     ],
+     "score": 71,
+     "released": "2026-10-17"
+    },
+    {
+     "id": "nemotron-3.5-super-vl-free",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-10-15"
+    },
+    {
+     "id": "ll-alpha-free",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-10-15"
+    },
+    {
+     "id": "gemini-4-argon",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-10-13"
+    },
+    {
+     "id": "muse-wonder-1.0",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "pdf",
+      "audio",
+      "reasoning"
+     ],
+     "released": "2026-10-12"
+    },
+    {
+     "id": "cat-jam-free",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-10-12"
+    },
+    {
+     "id": "claude-haiku-5-5",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-10-07"
+    },
+    {
+     "id": "exo-free",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-10-06"
+    },
+    {
+     "id": "beam-free",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-10-05"
+    },
+    {
+     "id": "fledge-alpha-free",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-10-01"
+    },
+    {
+     "id": "ling-3.1-flash-free",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-09-29"
+    },
+    {
+     "id": "gpt-6.1-sol",
+     "context": 1050000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-09-29"
+    },
+    {
+     "id": "claude-sonnet-5-5",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-09-28"
+    },
+    {
+     "id": "longcat-2.5-preview-free",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-09-25"
+    },
+    {
+     "id": "space-bunny-free",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "score": 41,
+     "released": "2026-09-23"
+    },
+    {
+     "id": "mimo-v2.6-flash-free",
+     "context": 200000,
+     "modalities": [
+      "text",
+      "image",
+      "audio",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-09-22"
+    },
+    {
+     "id": "gpt-6-sol",
+     "context": 1050000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-09-22"
+    },
+    {
+     "id": "gpt-6-luna",
+     "context": 1050000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-09-22"
+    },
+    {
+     "id": "claude-opus-5-5",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-09-22"
+    },
+    {
+     "id": "grok-4.7",
+     "context": 500000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-09-21"
+    },
+    {
+     "id": "step-5-preview-free",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-09-16"
+    },
+    {
+     "id": "gpt-6-astra",
+     "context": 1050000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-09-04"
+    },
+    {
+     "id": "qwen3.8-max",
+     "context": 1000000,
+     "modalities": [
+      "vision",
+      "reasoning"
+     ],
+     "score": 80,
+     "released": "2026-09-02"
+    },
+    {
+     "id": "muse-spark-1.3-contributor-free",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "pdf",
+      "audio",
+      "reasoning"
+     ],
+     "released": "2026-09-02"
+    },
+    {
+     "id": "muse-spark-1.3",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "pdf",
+      "audio",
+      "reasoning"
+     ],
+     "released": "2026-09-02"
+    },
+    {
+     "id": "gemini-3.8-flash",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-09-02"
+    },
+    {
+     "id": "claude-fable-5-1",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-09-01"
+    },
+    {
+     "id": "ling-3.0-flash-fin-free",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-08-27"
+    },
+    {
+     "id": "qwen3.8-flash",
+     "context": 1000000,
+     "modalities": [
+      "vision",
+      "reasoning"
+     ],
+     "score": 57,
+     "released": "2026-08-26"
+    },
+    {
+     "id": "glm-5.3-flash",
+     "context": 1000000,
+     "modalities": [
+      "vision",
+      "reasoning"
+     ],
+     "score": 79,
+     "released": "2026-08-26"
+    },
+    {
+     "id": "x-preview-f-free",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-08-21"
+    },
+    {
+     "id": "deepseek-v4-flash-vision-exp",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-08-21"
+    },
+    {
+     "id": "glm-5.3",
+     "context": 1000000,
+     "modalities": [
+      "reasoning"
+     ],
+     "score": 80,
+     "released": "2026-08-18"
+    },
+    {
+     "id": "gemini-3.7-flash",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-08-13"
+    },
+    {
+     "id": "deepseek-v4-pro",
+     "context": 1000000,
+     "modalities": [
+      "reasoning"
+     ],
+     "score": 68,
+     "released": "2026-08-13"
+    },
+    {
+     "id": "grok-4.6",
+     "context": 500000,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-08-12"
+    },
+    {
+     "id": "nemotron-3.5-lightning-free",
+     "context": 262144,
+     "modalities": [
+      "reasoning"
+     ],
+     "score": 39,
+     "released": "2026-08-11"
+    },
+    {
+     "id": "ling-3.0-tiny-free",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-08-06"
+    },
+    {
+     "id": "muse-spark-1.2-contributor-free",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "pdf",
+      "audio",
+      "reasoning"
+     ],
+     "released": "2026-08-05"
+    },
+    {
+     "id": "muse-spark-1.2",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "pdf",
+      "audio",
+      "reasoning"
+     ],
+     "released": "2026-08-05"
+    },
+    {
+     "id": "deepseek-v4-flash",
+     "context": 1000000,
+     "modalities": [
+      "reasoning"
+     ],
+     "score": 66,
+     "released": "2026-07-31"
+    },
+    {
+     "id": "claude-opus-5",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-07-24"
+    },
+    {
+     "id": "ling-3.0-flash-free",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-07-23"
+    },
+    {
+     "id": "laguna-s-2.1-free",
+     "context": 256000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-07-21"
+    },
+    {
+     "id": "gemini-3.6-flash",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-07-21"
+    },
+    {
+     "id": "gemini-3.5-flash-lite",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-07-21"
+    },
+    {
+     "id": "kimi-k3",
+     "context": 1048576,
+     "modalities": [
+      "vision",
+      "reasoning"
+     ],
+     "score": 68,
+     "released": "2026-07-16"
+    },
+    {
+     "id": "gpt-5.6-terra",
+     "context": 1050000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-07-09"
+    },
+    {
+     "id": "gpt-5.6-sol",
+     "context": 1050000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-07-09"
+    },
+    {
+     "id": "gpt-5.6-luna",
+     "context": 1050000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-07-09"
+    },
+    {
+     "id": "grok-4.5",
+     "context": 500000,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-07-08"
+    },
+    {
+     "id": "hy3-free",
+     "context": 190000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-07-06"
+    },
+    {
+     "id": "longcat-2.0-free",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-06-30"
+    },
+    {
+     "id": "claude-sonnet-5",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-06-30"
+    },
+    {
+     "id": "glm-5.2",
+     "context": 1000000,
+     "modalities": [
+      "reasoning"
+     ],
+     "score": 71,
+     "released": "2026-06-16"
+    },
+    {
+     "id": "kimi-k2.7-code",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-06-12"
+    },
+    {
+     "id": "north-mini-code-free",
+     "context": 256000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-06-09"
+    },
+    {
+     "id": "claude-fable-5",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-06-09"
+    },
+    {
+     "id": "nemotron-3-ultra-free",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-06-04"
+    },
+    {
+     "id": "minimax-m3",
+     "context": 1048576,
+     "modalities": [
+      "vision",
+      "reasoning"
+     ],
+     "score": 62,
+     "released": "2026-06-01"
+    },
+    {
+     "id": "claude-opus-4-8",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-05-28"
+    },
+    {
+     "id": "gemini-3.5-flash",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-05-19"
+    },
+    {
+     "id": "ring-2.6-1t-free",
+     "context": 262000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-05-08"
+    },
+    {
+     "id": "gpt-5.5-pro",
+     "context": 1050000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-04-23"
+    },
+    {
+     "id": "gpt-5.5",
+     "context": 1050000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-04-23"
+    },
+    {
+     "id": "mimo-v2.5-free",
+     "context": 200000,
+     "modalities": [
+      "text",
+      "image",
+      "audio",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-04-22"
+    },
+    {
+     "id": "ling-2.6-flash-free",
+     "context": 262100,
+     "modalities": [
+      "text"
+     ],
+     "released": "2026-04-21"
+    },
+    {
+     "id": "kimi-k2.6",
+     "context": 262144,
+     "modalities": [
+      "vision",
+      "reasoning"
+     ],
+     "score": 59,
+     "released": "2026-04-20"
+    },
+    {
+     "id": "hy3-preview-free",
+     "context": 256000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-04-20"
+    },
+    {
+     "id": "grok-build-0.1",
+     "context": 256000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-04-16"
+    },
+    {
+     "id": "claude-opus-4-7",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-04-16"
+    },
+    {
+     "id": "glm-5.1",
+     "context": 200000,
+     "modalities": [
+      "reasoning"
+     ],
+     "score": 58,
+     "released": "2026-04-07"
+    },
+    {
+     "id": "qwen3.6-plus",
+     "context": 1000000,
+     "modalities": [
+      "vision",
+      "reasoning"
+     ],
+     "score": 60,
+     "released": "2026-04-02"
+    },
+    {
+     "id": "minimax-m2.7",
+     "context": 204800,
+     "modalities": [
+      "reasoning"
+     ],
+     "score": 54,
+     "released": "2026-03-18"
+    },
+    {
+     "id": "mimo-v2-pro-free",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-03-18"
+    },
+    {
+     "id": "mimo-v2-omni-free",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "image",
+      "audio",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-03-18"
+    },
+    {
+     "id": "gpt-5.4-nano",
+     "context": 400000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-03-17"
+    },
+    {
+     "id": "gpt-5.4-mini",
+     "context": 400000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-03-17"
+    },
+    {
+     "id": "glm-5",
+     "context": 204800,
+     "modalities": [
+      "reasoning"
+     ],
+     "score": 63,
+     "released": "2026-03-15"
+    },
+    {
+     "id": "nemotron-3-super-free",
+     "context": 204800,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-03-11"
+    },
+    {
+     "id": "gpt-5.4-pro",
+     "context": 1050000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-03-05"
+    },
+    {
+     "id": "gpt-5.4",
+     "context": 1050000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-03-05"
+    },
+    {
+     "id": "gemini-3.1-pro",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-02-19"
+    },
+    {
+     "id": "claude-sonnet-4-6",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-02-17"
+    },
+    {
+     "id": "qwen3.5-plus",
+     "context": 1000000,
+     "modalities": [
+      "vision",
+      "reasoning"
+     ],
+     "score": 50,
+     "released": "2026-02-16"
+    },
+    {
+     "id": "minimax-m2.5",
+     "context": 204800,
+     "modalities": [
+      "reasoning"
+     ],
+     "score": 59,
+     "released": "2026-02-12"
+    },
+    {
+     "id": "gpt-5.3-codex-spark",
+     "context": 128000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-02-05"
+    },
+    {
+     "id": "gpt-5.3-codex",
+     "context": 400000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-02-05"
+    },
+    {
+     "id": "claude-opus-4-6",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-02-05"
+    },
+    {
+     "id": "trinity-large-preview-free",
+     "context": 131072,
+     "modalities": [
+      "text"
+     ],
+     "released": "2026-01-27"
+    },
+    {
+     "id": "kimi-k2.5",
+     "context": 262144,
+     "modalities": [
+      "vision",
+      "reasoning"
+     ],
+     "score": 53,
+     "released": "2026-01-27"
+    },
+    {
+     "id": "minimax-m2.1",
+     "context": 204800,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2025-12-23"
+    },
+    {
+     "id": "glm-4.7",
+     "context": 204800,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2025-12-22"
+    },
+    {
+     "id": "gemini-3-flash",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2025-12-17"
+    },
+    {
+     "id": "mimo-v2-flash-free",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2025-12-16"
+    },
+    {
+     "id": "gpt-5.2-codex",
+     "context": 400000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2025-12-11"
+    },
+    {
+     "id": "gpt-5.2",
+     "context": 400000,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2025-12-11"
+    },
+    {
+     "id": "claude-opus-4-5",
+     "context": 200000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2025-11-24"
+    },
+    {
+     "id": "gemini-3-pro",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2025-11-18"
+    },
+    {
+     "id": "gpt-5.1-codex-mini",
+     "context": 400000,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2025-11-13"
+    },
+    {
+     "id": "gpt-5.1-codex-max",
+     "context": 400000,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2025-11-13"
+    },
+    {
+     "id": "gpt-5.1-codex",
+     "context": 400000,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2025-11-13"
+    },
+    {
+     "id": "gpt-5.1",
+     "context": 400000,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2025-11-13"
+    },
+    {
+     "id": "kimi-k2-thinking",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2025-11-06"
+    },
+    {
+     "id": "big-pickle",
+     "context": 200000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "score": 40,
+     "released": "2025-10-17"
+    },
+    {
+     "id": "claude-haiku-4-5",
+     "context": 200000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2025-10-15"
+    },
+    {
+     "id": "glm-4.6",
+     "context": 204800,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2025-09-30"
+    },
+    {
+     "id": "claude-sonnet-4-5",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2025-09-29"
+    },
+    {
+     "id": "gpt-5-codex",
+     "context": 400000,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2025-09-15"
+    },
+    {
+     "id": "kimi-k2",
+     "context": 262144,
+     "modalities": [
+      "text"
+     ],
+     "released": "2025-09-05"
+    },
+    {
+     "id": "grok-code",
+     "context": 256000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2025-09-02"
+    },
+    {
+     "id": "gpt-5-nano",
+     "context": 400000,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2025-08-07"
+    },
+    {
+     "id": "gpt-5",
+     "context": 400000,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2025-08-07"
+    },
+    {
+     "id": "claude-opus-4-1",
+     "context": 200000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2025-08-05"
+    },
+    {
+     "id": "qwen3-coder",
+     "context": 262144,
+     "modalities": [
+      "text"
+     ],
+     "released": "2025-07-22"
+    },
+    {
+     "id": "claude-sonnet-4",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2025-05-22"
+    },
+    {
+     "id": "claude-3-5-haiku",
+     "context": 200000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "released": "2024-10-22"
+    }
+   ]
+  },
+  {
+   "id": "kilo-code",
+   "name": "Kilo Code",
+   "baseUrl": "https://api.kilo.ai/api/gateway",
+   "keylessModelFilter": {
+    "include": "(:free|/free)$"
+   },
+   "modelFilter": null,
+   "models": [
+    {
+     "id": "inclusionai/ling-3.2-flash:free",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-11-13"
+    },
+    {
+     "id": "paperinstruments/ultramarine-1-flash",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-11-12"
+    },
+    {
+     "id": "google/gemini-4-hydrogen",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-11-12"
+    },
+    {
+     "id": "nex-agi/nex-n2.6",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-11-10"
+    },
+    {
+     "id": "google/gemini-4-carbon",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-11-10"
+    },
+    {
+     "id": "baidu/ernie-light-dt-1.0-intl",
+     "context": 1024000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-11-10"
+    },
+    {
+     "id": "baidu/ernie-5.5-flash-preview:free",
+     "context": 1024000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-11-10"
+    },
+    {
+     "id": "meta/muse-ember",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "pdf",
+      "audio",
+      "reasoning"
+     ],
+     "released": "2026-11-09"
+    },
+    {
+     "id": "anthropic/claude-fable-5.2",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-11-09"
+    },
+    {
+     "id": "liquid/lfm-3-1.7b",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-11-06"
+    },
+    {
+     "id": "humansand/ampersand-v0.1",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-11-06"
+    },
+    {
+     "id": "deepseek/deepseek-v4.1-flash-1017-ultrafast",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-11-06"
+    },
+    {
+     "id": "thinkingmachines/inkling-2-small",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-11-05"
+    },
+    {
+     "id": "kt/midm-k-3.0-pro",
+     "context": 261795,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-11-05"
+    },
+    {
+     "id": "google/gemini-omni-1.2-flash",
+     "context": 131072,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-11-05"
+    },
+    {
+     "id": "tencent/hy4",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-11-04"
+    },
+    {
+     "id": "ricursiveai/ripple-65b-preview",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-11-04"
+    },
+    {
+     "id": "z-ai/glm-5.3-flashx-legal",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-11-02"
+    },
+    {
+     "id": "motif-technologies/motif-3",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-11-02"
+    },
+    {
+     "id": "meituan/longcat-2.5",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-11-02"
+    },
+    {
+     "id": "inclusionai/ling-3.1-flash-1019",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-10-30"
+    },
+    {
+     "id": "particle/particle-1",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-10-28"
+    },
+    {
+     "id": "particle-ai/particle-1",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-10-28"
+    },
+    {
+     "id": "openai/gpt-6.1-terra-pro",
+     "context": 1050000,
+     "modalities": [
+      "pdf",
+      "image",
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-10-26"
+    },
+    {
+     "id": "openai/gpt-6.1-terra-fast",
+     "context": 1050000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-10-26"
+    },
+    {
+     "id": "openai/gpt-6.1-terra",
+     "context": 1050000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-10-26"
+    },
+    {
+     "id": "moonshotai/kimi-k3.1-pro-highspeed",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-10-23"
+    },
+    {
+     "id": "moonshotai/kimi-k3.1-pro",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-10-23"
+    },
+    {
+     "id": "recursive/flint-v1.0:free",
+     "context": 262000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "score": 68,
+     "released": "2026-10-21"
+    },
+    {
+     "id": "scaledown/scaledown-summarize-1",
+     "context": 1000000,
+     "modalities": [
+      "text"
+     ],
+     "released": "2026-10-20"
+    },
+    {
+     "id": "scaledown/scaledown-extract-1",
+     "context": 1000000,
+     "modalities": [
+      "text"
+     ],
+     "released": "2026-10-20"
+    },
+    {
+     "id": "minimax/minimax-m3.1-flash",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-10-19"
+    },
+    {
+     "id": "inception/mercury-3",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-10-19"
+    },
+    {
+     "id": "elorian/glimpse",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-10-17"
+    },
+    {
+     "id": "deepseek/deepseek-v4.1-flash-1017-fast",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-10-17"
+    },
+    {
+     "id": "deepseek/deepseek-v4.1-flash-1017",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-10-17"
+    },
+    {
+     "id": "xingchen-agi/xing4.0-29b-a4b:free",
+     "context": 262000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "score": 68,
+     "released": "2026-10-16"
+    },
+    {
+     "id": "reflection/beam-free",
+     "context": 1000000,
+     "modalities": [
+      "text"
+     ],
+     "score": 55,
+     "released": "2026-10-16"
+    },
+    {
+     "id": "prism-ml/ternary-bonsai-2-9b",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-10-16"
+    },
+    {
+     "id": "unbiased/pareto-26.10",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image"
+     ],
+     "released": "2026-10-15"
+    },
+    {
+     "id": "nvidia/nemotron-3.5-super-vl:free",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "score": 68,
+     "released": "2026-10-15"
+    },
+    {
+     "id": "moondream/moondream3.1-9b-a2b",
+     "context": 32000,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-10-15"
+    },
+    {
+     "id": "moondream/moondream3-preview",
+     "context": 32000,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-10-15"
+    },
+    {
+     "id": "meta/muse-spark-open",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "pdf",
+      "audio",
+      "reasoning"
+     ],
+     "released": "2026-10-15"
+    },
+    {
+     "id": "~unbiased/pareto-latest",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image"
+     ],
+     "released": "2026-10-13"
+    },
+    {
+     "id": "unbiased/pareto-26.9",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "image"
+     ],
+     "released": "2026-10-13"
+    },
+    {
+     "id": "scaledown/summarize",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "released": "2026-10-13"
+    },
+    {
+     "id": "scaledown/extract",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "released": "2026-10-13"
+    },
+    {
+     "id": "liquid/lfm-2.5-24b-a2b",
+     "context": 128000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-10-13"
+    },
+    {
+     "id": "google/gemini-4-argon",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-10-13"
+    },
+    {
+     "id": "meta/muse-wonder",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "pdf",
+      "audio",
+      "reasoning"
+     ],
+     "released": "2026-10-12"
+    },
+    {
+     "id": "callstack/apex",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-10-08"
+    },
+    {
+     "id": "stealth/glyph-cluster",
+     "context": 256000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "score": 67,
+     "released": "2026-10-07"
+    },
+    {
+     "id": "anthropic/claude-haiku-5.5",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-10-07"
+    },
+    {
+     "id": "mistralai/mistral-large-4-0",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-10-06"
+    },
+    {
+     "id": "google/gemini-nano-banana-2.1",
+     "context": 65536,
+     "modalities": [
+      "image",
+      "text",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-10-06"
+    },
+    {
+     "id": "reflection/beam-1.0-501b-a23b",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-10-05"
+    },
+    {
+     "id": "unbiased/pareto-26.10-preview",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image"
+     ],
+     "released": "2026-10-01"
+    },
+    {
+     "id": "openai/gpt-6.1-sol-pro",
+     "context": 1050000,
+     "modalities": [
+      "pdf",
+      "image",
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-09-29"
+    },
+    {
+     "id": "openai/gpt-6.1-sol-fast",
+     "context": 1050000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-09-29"
+    },
+    {
+     "id": "openai/gpt-6.1-sol",
+     "context": 1050000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-09-29"
+    },
+    {
+     "id": "inclusionai/ling-3.1-flash",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-09-29"
+    },
+    {
+     "id": "anthropic/claude-sonnet-5.5",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-09-28"
+    },
+    {
+     "id": "perceptron/perceptron-mk1.5",
+     "context": 36864,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "reasoning"
+     ],
+     "released": "2026-09-25"
+    },
+    {
+     "id": "z-ai/glm-5.3-prime",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-09-23"
+    },
+    {
+     "id": "qwen/qwen3.8-max-prime",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-09-23"
+    },
+    {
+     "id": "aion-labs/aion-3.5-mini",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-09-23"
+    },
+    {
+     "id": "aion-labs/aion-3.5",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-09-23"
+    },
+    {
+     "id": "xiaomi/mimo-v2.6-pro",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "audio",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-09-22"
+    },
+    {
+     "id": "xiaomi/mimo-v2.6-flash",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "audio",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-09-22"
+    },
+    {
+     "id": "upstage/solar-mini4",
+     "context": 524288,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-09-22"
+    },
+    {
+     "id": "openai/gpt-6-sol-pro",
+     "context": 1050000,
+     "modalities": [
+      "pdf",
+      "image",
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-09-22"
+    },
+    {
+     "id": "openai/gpt-6-sol-fast",
+     "context": 1050000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-09-22"
+    },
+    {
+     "id": "openai/gpt-6-sol",
+     "context": 1050000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-09-22"
+    },
+    {
+     "id": "openai/gpt-6-luna-pro",
+     "context": 1050000,
+     "modalities": [
+      "pdf",
+      "image",
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-09-22"
+    },
+    {
+     "id": "openai/gpt-6-luna-fast",
+     "context": 1050000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-09-22"
+    },
+    {
+     "id": "openai/gpt-6-luna",
+     "context": 1050000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-09-22"
+    },
+    {
+     "id": "fireworks/ember-1",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-09-22"
+    },
+    {
+     "id": "anthropic/claude-opus-5.5",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-09-22"
+    },
+    {
+     "id": "xiaomi/mimo-v2.6-pro-ultraspeed",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "audio",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-09-21"
+    },
+    {
+     "id": "x-ai/grok-4.7",
+     "context": 500000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-09-21"
+    },
+    {
+     "id": "z-ai/glm-5.3-flashx",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-09-18"
+    },
+    {
+     "id": "prism-ml/ternary-bonsai-2-27b",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-09-18"
+    },
+    {
+     "id": "qwen/qwen3.8-omni-flash",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "audio",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-09-17"
+    },
+    {
+     "id": "stepfun/step-5-preview",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-09-16"
+    },
+    {
+     "id": "quiverai/arrow-2-telos",
+     "context": 131072,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-09-16"
+    },
+    {
+     "id": "quiverai/arrow-2",
+     "context": 131072,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-09-16"
+    },
+    {
+     "id": "~deepseek/deepseek-pro-latest",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-09-14"
+    },
+    {
+     "id": "~deepseek/deepseek-flash-latest",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-09-14"
+    },
+    {
+     "id": "~openai/gpt-terra-latest",
+     "context": 1050000,
+     "modalities": [
+      "pdf",
+      "image",
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-09-11"
+    },
+    {
+     "id": "~openai/gpt-sol-latest",
+     "context": 1050000,
+     "modalities": [
+      "pdf",
+      "image",
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-09-11"
+    },
+    {
+     "id": "~openai/gpt-luna-latest",
+     "context": 1050000,
+     "modalities": [
+      "pdf",
+      "image",
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-09-11"
+    },
+    {
+     "id": "~openai/gpt-astra-latest",
+     "context": 1050000,
+     "modalities": [
+      "pdf",
+      "image",
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-09-11"
+    },
+    {
+     "id": "sakana/fugu-ultra-v2",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-09-11"
+    },
+    {
+     "id": "sakana/fugu-max",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-09-11"
+    },
+    {
+     "id": "inclusionai/ling-3.0-flash-vl",
+     "context": 131072,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-09-10"
+    },
+    {
+     "id": "deepseek/deepseek-v4.1-flash-fast",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-09-10"
+    },
+    {
+     "id": "deepseek/deepseek-v4.1-flash",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-09-10"
+    },
+    {
+     "id": "nex-agi/nex-n2.5-pro",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-09-08"
+    },
+    {
+     "id": "nex-agi/nex-n2.5-mini",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-09-08"
+    },
+    {
+     "id": "inception/mercury-2.5",
+     "context": 260000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-09-08"
+    },
+    {
+     "id": "openai/gpt-6-astra-pro",
+     "context": 1050000,
+     "modalities": [
+      "pdf",
+      "image",
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-09-04"
+    },
+    {
+     "id": "openai/gpt-6-astra-fast",
+     "context": 1050000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-09-04"
+    },
+    {
+     "id": "openai/gpt-6-astra",
+     "context": 1050000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-09-04"
+    },
+    {
+     "id": "inclusionai/ling-3.0-flash-sante",
+     "context": 256000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-09-04"
+    },
+    {
+     "id": "qwen/qwen3.8-max-0902",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-09-02"
+    },
+    {
+     "id": "meta/muse-spark-1.3-contributor",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-09-02"
+    },
+    {
+     "id": "meta/muse-spark-1.3",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-09-02"
+    },
+    {
+     "id": "google/gemini-3.8-flash",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-09-02"
+    },
+    {
+     "id": "anthropic/claude-fable-5.1",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-09-01"
+    },
+    {
+     "id": "tencent/hy4-preview",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-08-28"
+    },
+    {
+     "id": "~z-ai/glm-flash-latest",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-08-27"
+    },
+    {
+     "id": "inclusionai/ling-3.0-flash-fin",
+     "context": 256000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-08-27"
+    },
+    {
+     "id": "google/gemini-omni-1.1-flash",
+     "context": 131072,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-08-27"
+    },
+    {
+     "id": "z-ai/glm-5.3-flash",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-08-26"
+    },
+    {
+     "id": "qwen/qwen3.8-flash",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-08-26"
+    },
+    {
+     "id": "ibm-granite/granite-4.2-8b",
+     "context": 131072,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-08-25"
+    },
+    {
+     "id": "meta/muse-spark-1.2-contributor",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-08-21"
+    },
+    {
+     "id": "deepseek/deepseek-v4-flash-vision-exp",
+     "context": 1048575,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-08-21"
+    },
+    {
+     "id": "~z-ai/glm-latest",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-08-19"
+    },
+    {
+     "id": "z-ai/glm-5.3-fast",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-08-14"
+    },
+    {
+     "id": "z-ai/glm-5.3",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-08-14"
+    },
+    {
+     "id": "qwen/qwen3.8-27b",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-08-14"
+    },
+    {
+     "id": "dots-studio/dots-3-note-preview:free",
+     "context": 512000,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "score": 64,
+     "released": "2026-08-14"
+    },
+    {
+     "id": "mixedbread/toast-1",
+     "context": 131000,
+     "modalities": [
+      "text"
+     ],
+     "released": "2026-08-13"
+    },
+    {
+     "id": "google/gemini-3.7-flash",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-08-13"
+    },
+    {
+     "id": "deepseek/deepseek-v4-pro-0813",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-08-13"
+    },
+    {
+     "id": "x-ai/grok-4.6",
+     "context": 500000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-08-12"
+    },
+    {
+     "id": "qwen/qwen3.8-2.4t-a95b",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-08-12"
+    },
+    {
+     "id": "nvidia/nemotron-3.5-lightning:free",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "score": 61,
+     "released": "2026-08-11"
+    },
+    {
+     "id": "meta/muse-glimmer-30b",
+     "context": 131072,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-08-10"
+    },
+    {
+     "id": "upstage/solar-pro4",
+     "context": 524288,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-08-06"
+    },
+    {
+     "id": "inclusionai/ling-3.0-tiny",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-08-06"
+    },
+    {
+     "id": "meta/muse-spark-1.2",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-08-05"
+    },
+    {
+     "id": "liquid/lfm-2.5-2.6b:free",
+     "context": 64000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "score": 56,
+     "released": "2026-08-04"
+    },
+    {
+     "id": "sakana/sakana-namazu",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-08-03"
+    },
+    {
+     "id": "qwen/qwen3.8-max",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-08-03"
+    },
+    {
+     "id": "~deepseek/deepseek-v4-flash-latest",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-08-01"
+    },
+    {
+     "id": "deepseek/deepseek-v4-flash-0731",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-07-31"
+    },
+    {
+     "id": "thinkingmachines/inkling-small",
+     "context": 524288,
+     "modalities": [
+      "text",
+      "image",
+      "audio",
+      "reasoning"
+     ],
+     "released": "2026-07-30"
+    },
+    {
+     "id": "anthropic/claude-opus-5",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-07-24"
+    },
+    {
+     "id": "inclusionai/ling-3.0-flash",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-07-23"
+    },
+    {
+     "id": "poolside/laguna-s-2.1:free",
+     "context": 256000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "score": 0,
+     "released": "2026-07-21"
+    },
+    {
+     "id": "google/gemini-3.6-flash",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-07-21"
+    },
+    {
+     "id": "google/gemini-3.5-flash-lite",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-07-21"
+    },
+    {
+     "id": "moonshotai/kimi-k3-fast",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-07-16"
+    },
+    {
+     "id": "moonshotai/kimi-k3",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-07-16"
+    },
+    {
+     "id": "thinkingmachines/inkling",
+     "context": 524288,
+     "modalities": [
+      "text",
+      "image",
+      "audio",
+      "reasoning"
+     ],
+     "released": "2026-07-15"
+    },
+    {
+     "id": "qwen/qwen3.7-flash",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-07-15"
+    },
+    {
+     "id": "openai/gpt-5.6-terra-pro",
+     "context": 1050000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-07-09"
+    },
+    {
+     "id": "openai/gpt-5.6-terra-fast",
+     "context": 1050000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-07-09"
+    },
+    {
+     "id": "openai/gpt-5.6-terra",
+     "context": 1050000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-07-09"
+    },
+    {
+     "id": "openai/gpt-5.6-sol-pro",
+     "context": 1050000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-07-09"
+    },
+    {
+     "id": "openai/gpt-5.6-sol-fast",
+     "context": 1050000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-07-09"
+    },
+    {
+     "id": "openai/gpt-5.6-sol",
+     "context": 1050000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-07-09"
+    },
+    {
+     "id": "openai/gpt-5.6-luna-pro",
+     "context": 1050000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-07-09"
+    },
+    {
+     "id": "openai/gpt-5.6-luna-fast",
+     "context": 1050000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-07-09"
+    },
+    {
+     "id": "openai/gpt-5.6-luna",
+     "context": 1050000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-07-09"
+    },
+    {
+     "id": "~x-ai/grok-latest",
+     "context": 500000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-07-08"
+    },
+    {
+     "id": "x-ai/grok-4.5",
+     "context": 500000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-07-08"
+    },
+    {
+     "id": "tencent/hy3",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-07-06"
+    },
+    {
+     "id": "poolside/laguna-xs-2.1:free",
+     "context": 262000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "score": 60,
+     "released": "2026-07-02"
+    },
+    {
+     "id": "meituan/longcat-2.0",
+     "context": 1048756,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-06-30"
+    },
+    {
+     "id": "google/gemini-omni-flash-preview",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-06-30"
+    },
+    {
+     "id": "google/gemini-3.1-flash-lite-image",
+     "context": 65536,
+     "modalities": [
+      "image",
+      "text",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-06-30"
+    },
+    {
+     "id": "anthropic/claude-sonnet-5",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-06-30"
+    },
+    {
+     "id": "bytedance-seed/seed-2-1-turbo",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-06-23"
+    },
+    {
+     "id": "sakana/fugu-ultra",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-06-15"
+    },
+    {
+     "id": "z-ai/glm-5.2-fast",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-06-13"
+    },
+    {
+     "id": "z-ai/glm-5.2",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-06-13"
+    },
+    {
+     "id": "tencent/hy-mt2-plus",
+     "context": 8000,
+     "modalities": [
+      "text"
+     ],
+     "released": "2026-06-12"
+    },
+    {
+     "id": "tencent/hy-mt2-lite",
+     "context": 8000,
+     "modalities": [
+      "text"
+     ],
+     "released": "2026-06-12"
+    },
+    {
+     "id": "moonshotai/kimi-k2.7-code-highspeed",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-06-12"
+    },
+    {
+     "id": "moonshotai/kimi-k2.7-code",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-06-12"
+    },
+    {
+     "id": "~anthropic/claude-fable-latest",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-06-09"
+    },
+    {
+     "id": "cohere/north-mini-code:free",
+     "context": 256000,
+     "modalities": [
+      "text",
+      "code",
+      "reasoning"
+     ],
+     "score": 57,
+     "released": "2026-06-09"
+    },
+    {
+     "id": "anthropic/claude-fable-5",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-06-09"
+    },
+    {
+     "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "score": 67,
+     "released": "2026-06-04"
+    },
+    {
+     "id": "qwen/qwen3.7-plus",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-06-02"
+    },
+    {
+     "id": "nvidia/nemotron-3.5-content-safety:free",
+     "context": 128000,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "score": 44,
+     "released": "2026-06-02"
+    },
+    {
+     "id": "minimax/minimax-m3",
+     "context": 524288,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-06-01"
+    },
+    {
+     "id": "stepfun/step-3.7-flash",
+     "context": 256000,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-05-29"
+    },
+    {
+     "id": "google/gemini-3.1-flash-image",
+     "context": 131072,
+     "modalities": [
+      "image",
+      "text",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-05-28"
+    },
+    {
+     "id": "google/gemini-3-pro-image",
+     "context": 65536,
+     "modalities": [
+      "image",
+      "text",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-05-28"
+    },
+    {
+     "id": "anthropic/claude-opus-4.8",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-05-28"
+    },
+    {
+     "id": "tencent/hy-mt2-pro",
+     "context": 8000,
+     "modalities": [
+      "text"
+     ],
+     "released": "2026-05-21"
+    },
+    {
+     "id": "tencent/hy-mt2-7b",
+     "context": 8192,
+     "modalities": [
+      "text"
+     ],
+     "released": "2026-05-21"
+    },
+    {
+     "id": "tencent/hy-mt2-30b-a3b",
+     "context": 8192,
+     "modalities": [
+      "text"
+     ],
+     "released": "2026-05-21"
+    },
+    {
+     "id": "tencent/hy-mt2-1.8b",
+     "context": 8192,
+     "modalities": [
+      "text"
+     ],
+     "released": "2026-05-21"
+    },
+    {
+     "id": "qwen/qwen3.7-max",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-05-21"
+    },
+    {
+     "id": "cohere/command-a-plus",
+     "context": 192000,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-05-20"
+    },
+    {
+     "id": "google/gemini-3.5-flash",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-05-19"
+    },
+    {
+     "id": "aion-labs/aion-3.0-mini",
+     "context": 131072,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-05-14"
+    },
+    {
+     "id": "perceptron/perceptron-mk1",
+     "context": 32768,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-05-12"
+    },
+    {
+     "id": "google/gemini-3.1-flash-lite",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-05-07"
+    },
+    {
+     "id": "openai/gpt-chat-latest",
+     "context": 400000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "released": "2026-05-05"
+    },
+    {
+     "id": "aion-labs/aion-3.0",
+     "context": 131072,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-05-05"
+    },
+    {
+     "id": "mistralai/mistral-medium-3-5",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-04-30"
+    },
+    {
+     "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+     "context": 256000,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "reasoning"
+     ],
+     "score": 56,
+     "released": "2026-04-28"
+    },
+    {
+     "id": "~openai/gpt-mini-latest",
+     "context": 400000,
+     "modalities": [
+      "pdf",
+      "image",
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-04-27"
+    },
+    {
+     "id": "~moonshotai/kimi-latest",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-04-27"
+    },
+    {
+     "id": "~google/gemini-pro-latest",
+     "context": 1048576,
+     "modalities": [
+      "audio",
+      "pdf",
+      "image",
+      "text",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-04-27"
+    },
+    {
+     "id": "~google/gemini-flash-latest",
+     "context": 1048576,
+     "modalities": [
+      "audio",
+      "pdf",
+      "image",
+      "text",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-04-27"
+    },
+    {
+     "id": "~anthropic/claude-sonnet-latest",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-04-27"
+    },
+    {
+     "id": "~anthropic/claude-haiku-latest",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-04-27"
+    },
+    {
+     "id": "qwen/qwen3.6-flash",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-04-27"
+    },
+    {
+     "id": "qwen/qwen3.5-plus-20260420",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-04-27"
+    },
+    {
+     "id": "deepseek/deepseek-v4-pro",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-04-24"
+    },
+    {
+     "id": "deepseek/deepseek-v4-flash",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-04-24"
+    },
+    {
+     "id": "openai/gpt-5.5-pro",
+     "context": 1050000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-04-23"
+    },
+    {
+     "id": "openai/gpt-5.5-fast",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-04-23"
+    },
+    {
+     "id": "openai/gpt-5.5",
+     "context": 1050000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-04-23"
+    },
+    {
+     "id": "xiaomi/mimo-v2.5-pro",
+     "context": 1024000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-04-22"
+    },
+    {
+     "id": "xiaomi/mimo-v2.5",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "audio",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-04-22"
+    },
+    {
+     "id": "qwen/qwen3.6-27b",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-04-22"
+    },
+    {
+     "id": "~anthropic/claude-opus-latest",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-04-21"
+    },
+    {
+     "id": "openrouter/pareto-code",
+     "context": 200000,
+     "modalities": [
+      "text"
+     ],
+     "released": "2026-04-21"
+    },
+    {
+     "id": "openai/gpt-5.4-image-2",
+     "context": 272000,
+     "modalities": [
+      "image",
+      "text",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-04-21"
+    },
+    {
+     "id": "tencent/hy3-preview",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-04-20"
+    },
+    {
+     "id": "moonshotai/kimi-k2.6",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-04-20"
+    },
+    {
+     "id": "x-ai/grok-4.3",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-04-17"
+    },
+    {
+     "id": "qwen/qwen3.6-35b-a3b",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-04-17"
+    },
+    {
+     "id": "x-ai/grok-build-0.1",
+     "context": 256000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-04-16"
+    },
+    {
+     "id": "inference-net/schematron-v2-turbo",
+     "context": 128000,
+     "modalities": [
+      "text"
+     ],
+     "released": "2026-04-16"
+    },
+    {
+     "id": "inference-net/schematron-v2-small",
+     "context": 128000,
+     "modalities": [
+      "text"
+     ],
+     "released": "2026-04-16"
+    },
+    {
+     "id": "anthropic/claude-opus-4.7",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-04-16"
+    },
+    {
+     "id": "meta/muse-spark-1.1",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-04-08"
+    },
+    {
+     "id": "z-ai/glm-5.1",
+     "context": 202752,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-04-07"
+    },
+    {
+     "id": "qwen/qwen3.6-plus",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-04-02"
+    },
+    {
+     "id": "google/gemma-4-31b-it",
+     "context": 262144,
+     "modalities": [
+      "image",
+      "text",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-04-02"
+    },
+    {
+     "id": "google/gemma-4-26b-a4b-it",
+     "context": 262144,
+     "modalities": [
+      "image",
+      "text",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-04-02"
+    },
+    {
+     "id": "z-ai/glm-5v-turbo",
+     "context": 202752,
+     "modalities": [
+      "image",
+      "text",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-04-01"
+    },
+    {
+     "id": "x-ai/grok-4.20-multi-agent",
+     "context": 2000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-03-31"
+    },
+    {
+     "id": "x-ai/grok-4.20",
+     "context": 2000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-03-31"
+    },
+    {
+     "id": "google/lyria-3-pro-preview",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "audio"
+     ],
+     "released": "2026-03-25"
+    },
+    {
+     "id": "google/lyria-3-clip-preview",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "audio"
+     ],
+     "released": "2026-03-25"
+    },
+    {
+     "id": "minimax/minimax-m2.7-highspeed",
+     "context": 204800,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-03-18"
+    },
+    {
+     "id": "minimax/minimax-m2.7",
+     "context": 196608,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-03-18"
+    },
+    {
+     "id": "openai/gpt-5.4-nano",
+     "context": 400000,
+     "modalities": [
+      "pdf",
+      "image",
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-03-17"
+    },
+    {
+     "id": "openai/gpt-5.4-mini-fast",
+     "context": 400000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-03-17"
+    },
+    {
+     "id": "openai/gpt-5.4-mini",
+     "context": 400000,
+     "modalities": [
+      "pdf",
+      "image",
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-03-17"
+    },
+    {
+     "id": "z-ai/glm-5-turbo",
+     "context": 202752,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-03-16"
+    },
+    {
+     "id": "mistralai/mistral-small-2603",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-03-16"
+    },
+    {
+     "id": "openrouter/bodybuilder",
+     "context": 128000,
+     "modalities": [
+      "text"
+     ],
+     "released": "2026-03-15"
+    },
+    {
+     "id": "openrouter/auto",
+     "context": 2000000,
+     "modalities": [
+      "audio",
+      "image",
+      "pdf",
+      "text",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-03-15"
+    },
+    {
+     "id": "x-ai/grok-4.20-reasoning-beta",
+     "context": 2000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-03-11"
+    },
+    {
+     "id": "x-ai/grok-4.20-non-reasoning-beta",
+     "context": 2000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "released": "2026-03-11"
+    },
+    {
+     "id": "x-ai/grok-4.20-multi-agent-beta",
+     "context": 2000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-03-11"
+    },
+    {
+     "id": "rekaai/reka-edge",
+     "context": 16384,
+     "modalities": [
+      "image",
+      "text",
+      "video"
+     ],
+     "released": "2026-03-11"
+    },
+    {
+     "id": "nvidia/nemotron-3-super-120b-a12b:free",
+     "context": 262000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "score": 55,
+     "released": "2026-03-11"
+    },
+    {
+     "id": "x-ai/grok-4.20-reasoning",
+     "context": 2000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-03-10"
+    },
+    {
+     "id": "x-ai/grok-4.20-non-reasoning",
+     "context": 2000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "released": "2026-03-10"
+    },
+    {
+     "id": "openai/gpt-5.4-pro",
+     "context": 1050000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-03-05"
+    },
+    {
+     "id": "openai/gpt-5.4-fast",
+     "context": 1050000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-03-05"
+    },
+    {
+     "id": "openai/gpt-5.4",
+     "context": 1050000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-03-05"
+    },
+    {
+     "id": "google/gemini-3.1-flash-lite-preview",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-03-03"
+    },
+    {
+     "id": "google/gemini-3.1-flash-image-preview",
+     "context": 65536,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-02-26"
+    },
+    {
+     "id": "qwen/qwen3.5-flash-02-23",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-02-25"
+    },
+    {
+     "id": "inception/mercury-2",
+     "context": 128000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-02-24"
+    },
+    {
+     "id": "qwen/qwen3.5-flash",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-02-23"
+    },
+    {
+     "id": "qwen/qwen3.5-9b",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-02-23"
+    },
+    {
+     "id": "qwen/qwen3.5-35b-a3b",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-02-23"
+    },
+    {
+     "id": "qwen/qwen3.5-27b",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-02-23"
+    },
+    {
+     "id": "qwen/qwen3.5-122b-a10b",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-02-23"
+    },
+    {
+     "id": "google/gemini-3.1-pro-preview-customtools",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-02-19"
+    },
+    {
+     "id": "google/gemini-3.1-pro-preview",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-02-19"
+    },
+    {
+     "id": "anthropic/claude-sonnet-4.6",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-02-17"
+    },
+    {
+     "id": "qwen/qwen3.5-plus-02-15",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-02-16"
+    },
+    {
+     "id": "qwen/qwen3.5-plus",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-02-16"
+    },
+    {
+     "id": "qwen/qwen3.5-397b-a17b",
+     "context": 256000,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-02-15"
+    },
+    {
+     "id": "bytedance-seed/seed-2.0-mini",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-02-14"
+    },
+    {
+     "id": "bytedance-seed/seed-2.0-lite",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "released": "2026-02-14"
+    },
+    {
+     "id": "minimax/minimax-m2.5-highspeed",
+     "context": 204800,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-02-13"
+    },
+    {
+     "id": "z-ai/glm-5",
+     "context": 202752,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-02-12"
+    },
+    {
+     "id": "minimax/minimax-m2.5",
+     "context": 198000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-02-12"
+    },
+    {
+     "id": "openai/gpt-5.3-codex-fast",
+     "context": 400000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-02-05"
+    },
+    {
+     "id": "openai/gpt-5.3-codex",
+     "context": 400000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-02-05"
+    },
+    {
+     "id": "anthropic/claude-opus-4.6",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2026-02-05"
+    },
+    {
+     "id": "qwen/qwen3-coder-next",
+     "context": 262144,
+     "modalities": [
+      "text"
+     ],
+     "released": "2026-02-03"
+    },
+    {
+     "id": "openrouter/free",
+     "context": 200000,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-02-01"
+    },
+    {
+     "id": "stepfun/step-3.5-flash",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-01-29"
+    },
+    {
+     "id": "moonshotai/kimi-k2.5",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2026-01-27"
+    },
+    {
+     "id": "qwen/qwen3-max-thinking",
+     "context": 256000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-01-23"
+    },
+    {
+     "id": "z-ai/glm-4.7-flashx",
+     "context": 200000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-01-19"
+    },
+    {
+     "id": "z-ai/glm-4.7-flash",
+     "context": 131072,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2026-01-19"
+    },
+    {
+     "id": "minimax/minimax-m2.1-lightning",
+     "context": 204800,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2025-12-23"
+    },
+    {
+     "id": "minimax/minimax-m2.1",
+     "context": 204800,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2025-12-23"
+    },
+    {
+     "id": "z-ai/glm-4.7",
+     "context": 204800,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2025-12-22"
+    },
+    {
+     "id": "aion-labs/aion-2.0",
+     "context": 131072,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2025-12-21"
+    },
+    {
+     "id": "google/gemini-3-flash-preview",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2025-12-17"
+    },
+    {
+     "id": "google/gemini-3-flash",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2025-12-17"
+    },
+    {
+     "id": "nvidia/nemotron-3-nano-30b-a3b",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2025-12-15"
+    },
+    {
+     "id": "openai/gpt-5.2-pro",
+     "context": 400000,
+     "modalities": [
+      "image",
+      "text",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2025-12-11"
+    },
+    {
+     "id": "openai/gpt-5.2-fast",
+     "context": 400000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2025-12-11"
+    },
+    {
+     "id": "openai/gpt-5.2-codex",
+     "context": 400000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2025-12-11"
+    },
+    {
+     "id": "openai/gpt-5.2",
+     "context": 400000,
+     "modalities": [
+      "pdf",
+      "image",
+      "text",
+      "reasoning"
+     ],
+     "released": "2025-12-11"
+    },
+    {
+     "id": "mistralai/devstral-2512",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "pdf"
+     ],
+     "released": "2025-12-09"
+    },
+    {
+     "id": "z-ai/glm-4.6v",
+     "context": 131072,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "released": "2025-12-08"
+    },
+    {
+     "id": "relace/relace-search",
+     "context": 256000,
+     "modalities": [
+      "text"
+     ],
+     "released": "2025-12-08"
+    },
+    {
+     "id": "mistralai/mistral-large-2512",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "released": "2025-12-02"
+    },
+    {
+     "id": "mistralai/ministral-8b-2512",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "image"
+     ],
+     "released": "2025-12-02"
+    },
+    {
+     "id": "mistralai/ministral-3b-2512",
+     "context": 131072,
+     "modalities": [
+      "text",
+      "image"
+     ],
+     "released": "2025-12-02"
+    },
+    {
+     "id": "mistralai/ministral-14b-2512",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "image"
+     ],
+     "released": "2025-12-02"
+    },
+    {
+     "id": "mistralai/ministral-14b",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "released": "2025-12-02"
+    },
+    {
+     "id": "amazon/nova-2-lite-v1",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2025-12-02"
+    },
+    {
+     "id": "deepseek/deepseek-v3.2-thinking",
+     "context": 128000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2025-12-01"
+    },
+    {
+     "id": "deepseek/deepseek-v3.2",
+     "context": 163840,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2025-12-01"
+    },
+    {
+     "id": "deepseek/deepseek-chat",
+     "context": 128000,
+     "modalities": [
+      "text"
+     ],
+     "released": "2025-12-01"
+    },
+    {
+     "id": "anthropic/claude-opus-4.5",
+     "context": 200000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2025-11-24"
+    },
+    {
+     "id": "google/gemini-3-pro-image-preview",
+     "context": 65536,
+     "modalities": [
+      "image",
+      "text",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2025-11-20"
+    },
+    {
+     "id": "openai/gpt-5.1-codex-mini",
+     "context": 400000,
+     "modalities": [
+      "image",
+      "text",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2025-11-13"
+    },
+    {
+     "id": "openai/gpt-5.1-codex-max",
+     "context": 400000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2025-11-13"
+    },
+    {
+     "id": "openai/gpt-5.1-codex",
+     "context": 400000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2025-11-13"
+    },
+    {
+     "id": "openai/gpt-5.1",
+     "context": 400000,
+     "modalities": [
+      "image",
+      "text",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2025-11-13"
+    },
+    {
+     "id": "openai/gpt-5.1-thinking-fast",
+     "context": 400000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2025-11-12"
+    },
+    {
+     "id": "openai/gpt-5.1-thinking",
+     "context": 400000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2025-11-12"
+    },
+    {
+     "id": "moonshotai/kimi-k2-thinking",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2025-11-06"
+    },
+    {
+     "id": "perplexity/sonar-pro-search",
+     "context": 200000,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2025-10-30"
+    },
+    {
+     "id": "openai/gpt-oss-safeguard-20b",
+     "context": 131072,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2025-10-29"
+    },
+    {
+     "id": "openai/gpt-oss-safeguard-120b",
+     "context": 128000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2025-10-29"
+    },
+    {
+     "id": "nvidia/nemotron-nano-12b-v2-vl",
+     "context": 131072,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2025-10-28"
+    },
+    {
+     "id": "minimax/minimax-m2",
+     "context": 205000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2025-10-27"
+    },
+    {
+     "id": "openai/gpt-5-image-mini",
+     "context": 400000,
+     "modalities": [
+      "pdf",
+      "image",
+      "text",
+      "reasoning"
+     ],
+     "released": "2025-10-16"
+    },
+    {
+     "id": "anthropic/claude-haiku-4.5",
+     "context": 200000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2025-10-15"
+    },
+    {
+     "id": "qwen/qwen3-vl-8b-instruct",
+     "context": 262144,
+     "modalities": [
+      "image",
+      "text"
+     ],
+     "released": "2025-10-14"
+    },
+    {
+     "id": "openai/gpt-5-image",
+     "context": 400000,
+     "modalities": [
+      "image",
+      "text",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2025-10-14"
+    },
+    {
+     "id": "interfaze/interfaze-beta",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2025-10-07"
+    },
+    {
+     "id": "qwen/qwen3-vl-30b-a3b-thinking",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2025-10-06"
+    },
+    {
+     "id": "openai/gpt-audio-mini",
+     "context": 128000,
+     "modalities": [
+      "text",
+      "audio",
+      "pdf"
+     ],
+     "released": "2025-10-06"
+    },
+    {
+     "id": "openai/gpt-5-pro",
+     "context": 400000,
+     "modalities": [
+      "image",
+      "text",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2025-10-06"
+    },
+    {
+     "id": "qwen/qwen3-vl-30b-a3b-instruct",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "image"
+     ],
+     "released": "2025-10-04"
+    },
+    {
+     "id": "z-ai/glm-4.6",
+     "context": 202752,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2025-09-30"
+    },
+    {
+     "id": "deepseek/deepseek-v3.2-exp",
+     "context": 163840,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2025-09-29"
+    },
+    {
+     "id": "anthropic/claude-sonnet-4.5",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2025-09-29"
+    },
+    {
+     "id": "thedrummer/cydonia-24b-v4.1",
+     "context": 131072,
+     "modalities": [
+      "text"
+     ],
+     "released": "2025-09-27"
+    },
+    {
+     "id": "relace/relace-apply-3",
+     "context": 256000,
+     "modalities": [
+      "text"
+     ],
+     "released": "2025-09-26"
+    },
+    {
+     "id": "qwen/qwen3-vl-235b-a22b-instruct",
+     "context": 131072,
+     "modalities": [
+      "text",
+      "image"
+     ],
+     "released": "2025-09-23"
+    },
+    {
+     "id": "deepseek/deepseek-v3.1-terminus",
+     "context": 163840,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2025-09-22"
+    },
+    {
+     "id": "openai/gpt-5-codex",
+     "context": 400000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2025-09-15"
+    },
+    {
+     "id": "moonshotai/kimi-k2-0905",
+     "context": 262144,
+     "modalities": [
+      "text"
+     ],
+     "released": "2025-09-05"
+    },
+    {
+     "id": "qwen/qwen3-next-80b-a3b-thinking",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2025-09-01"
+    },
+    {
+     "id": "qwen/qwen3-next-80b-a3b-instruct",
+     "context": 262144,
+     "modalities": [
+      "text"
+     ],
+     "released": "2025-09-01"
+    },
+    {
+     "id": "openai/gpt-audio",
+     "context": 128000,
+     "modalities": [
+      "text",
+      "audio",
+      "pdf"
+     ],
+     "released": "2025-08-28"
+    },
+    {
+     "id": "nousresearch/hermes-4-405b",
+     "context": 131072,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2025-08-26"
+    },
+    {
+     "id": "google/gemini-2.5-flash-image",
+     "context": 32768,
+     "modalities": [
+      "image",
+      "text",
+      "pdf"
+     ],
+     "released": "2025-08-26"
+    },
+    {
+     "id": "deepseek/deepseek-chat-v3.1",
+     "context": 163840,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2025-08-21"
+    },
+    {
+     "id": "nvidia/nemotron-nano-9b-v2",
+     "context": 131072,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2025-08-18"
+    },
+    {
+     "id": "mistralai/mistral-medium-3.1",
+     "context": 131072,
+     "modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "released": "2025-08-12"
+    },
+    {
+     "id": "z-ai/glm-4.5v",
+     "context": 65536,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2025-08-11"
+    },
+    {
+     "id": "openai/gpt-5-nano",
+     "context": 400000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2025-08-07"
+    },
+    {
+     "id": "openai/gpt-5-mini-fast",
+     "context": 400000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2025-08-07"
+    },
+    {
+     "id": "openai/gpt-5-mini",
+     "context": 400000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2025-08-07"
+    },
+    {
+     "id": "openai/gpt-5-fast",
+     "context": 400000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2025-08-07"
+    },
+    {
+     "id": "openai/gpt-5",
+     "context": 400000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2025-08-07"
+    },
+    {
+     "id": "openai/gpt-oss-20b",
+     "context": 131072,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2025-08-05"
+    },
+    {
+     "id": "openai/gpt-oss-120b",
+     "context": 131072,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2025-08-05"
+    },
+    {
+     "id": "anthropic/claude-opus-4.1",
+     "context": 200000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2025-08-05"
+    },
+    {
+     "id": "qwen/qwen3-coder-30b-a3b-instruct",
+     "context": 262144,
+     "modalities": [
+      "text"
+     ],
+     "released": "2025-07-31"
+    },
+    {
+     "id": "mistralai/codestral-2508",
+     "context": 256000,
+     "modalities": [
+      "text",
+      "pdf"
+     ],
+     "released": "2025-07-30"
+    },
+    {
+     "id": "z-ai/glm-4.5-air",
+     "context": 131072,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2025-07-28"
+    },
+    {
+     "id": "z-ai/glm-4.5",
+     "context": 131072,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2025-07-28"
+    },
+    {
+     "id": "qwen/qwen3-coder-flash",
+     "context": 1000000,
+     "modalities": [
+      "text"
+     ],
+     "released": "2025-07-28"
+    },
+    {
+     "id": "qwen/qwen3-30b-a3b-instruct-2507",
+     "context": 262144,
+     "modalities": [
+      "text"
+     ],
+     "released": "2025-07-28"
+    },
+    {
+     "id": "qwen/qwen3-235b-a22b-thinking-2507",
+     "context": 128000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2025-07-25"
+    },
+    {
+     "id": "qwen/qwen3-coder",
+     "context": 262144,
+     "modalities": [
+      "text"
+     ],
+     "released": "2025-07-22"
+    },
+    {
+     "id": "bytedance/ui-tars-1.5-7b",
+     "context": 128000,
+     "modalities": [
+      "image",
+      "text"
+     ],
+     "released": "2025-07-22"
+    },
+    {
+     "id": "qwen/qwen3-235b-a22b-2507",
+     "context": 131072,
+     "modalities": [
+      "text"
+     ],
+     "released": "2025-07-21"
+    },
+    {
+     "id": "mistralai/voxtral-small-24b-2507",
+     "context": 32768,
+     "modalities": [
+      "text",
+      "audio",
+      "pdf"
+     ],
+     "released": "2025-07-15"
+    },
+    {
+     "id": "moonshotai/kimi-k2",
+     "context": 131072,
+     "modalities": [
+      "text"
+     ],
+     "released": "2025-07-11"
+    },
+    {
+     "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
+     "context": 128000,
+     "modalities": [
+      "text"
+     ],
+     "released": "2025-07-09"
+    },
+    {
+     "id": "tencent/hunyuan-a13b-instruct",
+     "context": 131072,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2025-07-08"
+    },
+    {
+     "id": "morph/morph-v3-large",
+     "context": 262144,
+     "modalities": [
+      "text"
+     ],
+     "released": "2025-07-07"
+    },
+    {
+     "id": "morph/morph-v3-fast",
+     "context": 262144,
+     "modalities": [
+      "text"
+     ],
+     "released": "2025-07-07"
+    },
+    {
+     "id": "mistralai/mistral-small-3.2-24b-instruct",
+     "context": 32768,
+     "modalities": [
+      "image",
+      "text"
+     ],
+     "released": "2025-06-20"
+    },
+    {
+     "id": "google/gemini-2.5-pro",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "audio",
+      "video",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2025-06-17"
+    },
+    {
+     "id": "google/gemini-2.5-flash-lite",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "audio",
+      "video",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2025-06-17"
+    },
+    {
+     "id": "google/gemini-2.5-flash",
+     "context": 1048576,
+     "modalities": [
+      "text",
+      "image",
+      "audio",
+      "video",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2025-06-17"
+    },
+    {
+     "id": "openai/o3-pro",
+     "context": 200000,
+     "modalities": [
+      "text",
+      "pdf",
+      "image",
+      "reasoning"
+     ],
+     "released": "2025-06-10"
+    },
+    {
+     "id": "google/gemini-2.5-pro-preview",
+     "context": 1048576,
+     "modalities": [
+      "pdf",
+      "image",
+      "text",
+      "audio",
+      "reasoning"
+     ],
+     "released": "2025-06-05"
+    },
+    {
+     "id": "deepseek/deepseek-r1-0528",
+     "context": 163840,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2025-05-28"
+    },
+    {
+     "id": "mistralai/mistral-medium-3",
+     "context": 131072,
+     "modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "released": "2025-05-07"
+    },
+    {
+     "id": "amazon/nova-premier-v1",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image"
+     ],
+     "released": "2025-04-30"
+    },
+    {
+     "id": "meta-llama/llama-guard-4-12b",
+     "context": 163840,
+     "modalities": [
+      "text",
+      "image"
+     ],
+     "released": "2025-04-29"
+    },
+    {
+     "id": "writer/palmyra-x5",
+     "context": 1040000,
+     "modalities": [
+      "text"
+     ],
+     "released": "2025-04-28"
+    },
+    {
+     "id": "qwen/qwen3-32b",
+     "context": 40960,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2025-04-28"
+    },
+    {
+     "id": "qwen/qwen3-30b-a3b",
+     "context": 40960,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2025-04-28"
+    },
+    {
+     "id": "qwen/qwen-3-14b",
+     "context": 40960,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2025-04-28"
+    },
+    {
+     "id": "openai/o4-mini",
+     "context": 200000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2025-04-16"
+    },
+    {
+     "id": "openai/o3-fast",
+     "context": 200000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2025-04-16"
+    },
+    {
+     "id": "openai/o3",
+     "context": 200000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2025-04-16"
+    },
+    {
+     "id": "openai/gpt-4.1-nano",
+     "context": 1047576,
+     "modalities": [
+      "image",
+      "text",
+      "pdf"
+     ],
+     "released": "2025-04-14"
+    },
+    {
+     "id": "openai/gpt-4.1-mini-fast",
+     "context": 1047576,
+     "modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "released": "2025-04-14"
+    },
+    {
+     "id": "openai/gpt-4.1-mini",
+     "context": 1047576,
+     "modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "released": "2025-04-14"
+    },
+    {
+     "id": "openai/gpt-4.1-fast",
+     "context": 1047576,
+     "modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "released": "2025-04-14"
+    },
+    {
+     "id": "openai/gpt-4.1",
+     "context": 1047576,
+     "modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "released": "2025-04-14"
+    },
+    {
+     "id": "meta-llama/llama-4-scout",
+     "context": 327680,
+     "modalities": [
+      "text",
+      "image"
+     ],
+     "released": "2025-04-05"
+    },
+    {
+     "id": "meta-llama/llama-4-maverick",
+     "context": 524288,
+     "modalities": [
+      "text",
+      "image"
+     ],
+     "released": "2025-04-05"
+    },
+    {
+     "id": "deepseek/deepseek-chat-v3-0324",
+     "context": 128000,
+     "modalities": [
+      "text"
+     ],
+     "released": "2025-03-24"
+    },
+    {
+     "id": "mistralai/mistral-small-3.1-24b-instruct",
+     "context": 128000,
+     "modalities": [
+      "text",
+      "image"
+     ],
+     "released": "2025-03-17"
+    },
+    {
+     "id": "cohere/command-a",
+     "context": 256000,
+     "modalities": [
+      "text"
+     ],
+     "released": "2025-03-13"
+    },
+    {
+     "id": "google/gemma-3-4b-it",
+     "context": 131072,
+     "modalities": [
+      "text",
+      "image"
+     ],
+     "released": "2025-03-12"
+    },
+    {
+     "id": "google/gemma-3-27b-it",
+     "context": 131072,
+     "modalities": [
+      "text",
+      "image"
+     ],
+     "released": "2025-03-12"
+    },
+    {
+     "id": "google/gemma-3-12b-it",
+     "context": 131072,
+     "modalities": [
+      "text",
+      "image"
+     ],
+     "released": "2025-03-12"
+    },
+    {
+     "id": "thedrummer/skyfall-36b-v2",
+     "context": 32768,
+     "modalities": [
+      "text"
+     ],
+     "released": "2025-03-10"
+    },
+    {
+     "id": "rekaai/reka-flash-3",
+     "context": 65536,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2025-03-10"
+    },
+    {
+     "id": "perplexity/sonar-reasoning-pro",
+     "context": 128000,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "2025-03-07"
+    },
+    {
+     "id": "perplexity/sonar-pro",
+     "context": 200000,
+     "modalities": [
+      "text",
+      "image"
+     ],
+     "released": "2025-03-07"
+    },
+    {
+     "id": "perplexity/sonar-deep-research",
+     "context": 128000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2025-03-07"
+    },
+    {
+     "id": "inception/mercury-coder-small",
+     "context": 32000,
+     "modalities": [
+      "text"
+     ],
+     "released": "2025-02-26"
+    },
+    {
+     "id": "mistralai/mistral-saba",
+     "context": 32768,
+     "modalities": [
+      "text",
+      "pdf"
+     ],
+     "released": "2025-02-17"
+    },
+    {
+     "id": "aion-labs/aion-rp-llama-3.1-8b",
+     "context": 32768,
+     "modalities": [
+      "text"
+     ],
+     "released": "2025-02-04"
+    },
+    {
+     "id": "mistralai/mistral-small-24b-instruct-2501",
+     "context": 32768,
+     "modalities": [
+      "text"
+     ],
+     "released": "2025-01-30"
+    },
+    {
+     "id": "perplexity/sonar",
+     "context": 127072,
+     "modalities": [
+      "text",
+      "image"
+     ],
+     "released": "2025-01-27"
+    },
+    {
+     "id": "qwen/qwen2.5-vl-72b-instruct",
+     "context": 128000,
+     "modalities": [
+      "text",
+      "image"
+     ],
+     "released": "2025-01-26"
+    },
+    {
+     "id": "deepseek/deepseek-r1",
+     "context": 128000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2025-01-20"
+    },
+    {
+     "id": "microsoft/phi-4",
+     "context": 16384,
+     "modalities": [
+      "text"
+     ],
+     "released": "2025-01-10"
+    },
+    {
+     "id": "openai/o3-mini",
+     "context": 200000,
+     "modalities": [
+      "text",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2024-12-20"
+    },
+    {
+     "id": "cohere/command-r7b-12-2024",
+     "context": 128000,
+     "modalities": [
+      "text"
+     ],
+     "released": "2024-12-13"
+    },
+    {
+     "id": "meta-llama/llama-3.3-70b-instruct",
+     "context": 128000,
+     "modalities": [
+      "text"
+     ],
+     "released": "2024-12-06"
+    },
+    {
+     "id": "openai/o1",
+     "context": 200000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "2024-12-05"
+    },
+    {
+     "id": "amazon/nova-pro-v1",
+     "context": 300000,
+     "modalities": [
+      "text",
+      "image"
+     ],
+     "released": "2024-12-05"
+    },
+    {
+     "id": "amazon/nova-micro-v1",
+     "context": 128000,
+     "modalities": [
+      "text"
+     ],
+     "released": "2024-12-05"
+    },
+    {
+     "id": "amazon/nova-lite-v1",
+     "context": 300000,
+     "modalities": [
+      "text",
+      "image"
+     ],
+     "released": "2024-12-05"
+    },
+    {
+     "id": "amazon/nova-pro",
+     "context": 300000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "released": "2024-12-03"
+    },
+    {
+     "id": "amazon/nova-micro",
+     "context": 128000,
+     "modalities": [
+      "text"
+     ],
+     "released": "2024-12-03"
+    },
+    {
+     "id": "amazon/nova-lite",
+     "context": 300000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "released": "2024-12-03"
+    },
+    {
+     "id": "openai/gpt-4o-2024-11-20",
+     "context": 128000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "released": "2024-11-20"
+    },
+    {
+     "id": "qwen/qwen-2.5-coder-32b-instruct",
+     "context": 32768,
+     "modalities": [
+      "text"
+     ],
+     "released": "2024-11-12"
+    },
+    {
+     "id": "thedrummer/unslopnemo-12b",
+     "context": 1024000,
+     "modalities": [
+      "text"
+     ],
+     "released": "2024-11-08"
+    },
+    {
+     "id": "anthracite-org/magnum-v4-72b",
+     "context": 32768,
+     "modalities": [
+      "text"
+     ],
+     "released": "2024-10-22"
+    },
+    {
+     "id": "mistralai/ministral-8b",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "image"
+     ],
+     "released": "2024-10-16"
+    },
+    {
+     "id": "mistralai/ministral-3b",
+     "context": 131072,
+     "modalities": [
+      "text",
+      "image"
+     ],
+     "released": "2024-10-16"
+    },
+    {
+     "id": "meta-llama/llama-3.2-3b-instruct",
+     "context": 80000,
+     "modalities": [
+      "text"
+     ],
+     "released": "2024-09-25"
+    },
+    {
+     "id": "meta-llama/llama-3.2-1b-instruct",
+     "context": 60000,
+     "modalities": [
+      "text"
+     ],
+     "released": "2024-09-25"
+    },
+    {
+     "id": "qwen/qwen-2.5-72b-instruct",
+     "context": 32768,
+     "modalities": [
+      "text"
+     ],
+     "released": "2024-09-19"
+    },
+    {
+     "id": "mistralai/mistral-small",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "image"
+     ],
+     "released": "2024-09-17"
+    },
+    {
+     "id": "cohere/command-r-plus-08-2024",
+     "context": 128000,
+     "modalities": [
+      "text"
+     ],
+     "released": "2024-08-30"
+    },
+    {
+     "id": "cohere/command-r-08-2024",
+     "context": 128000,
+     "modalities": [
+      "text"
+     ],
+     "released": "2024-08-30"
+    },
+    {
+     "id": "sao10k/l3.1-euryale-70b",
+     "context": 131072,
+     "modalities": [
+      "text"
+     ],
+     "released": "2024-08-28"
+    },
+    {
+     "id": "sao10k/l3-lunaris-8b",
+     "context": 8192,
+     "modalities": [
+      "text"
+     ],
+     "released": "2024-08-13"
+    },
+    {
+     "id": "openai/gpt-4o-2024-08-06",
+     "context": 128000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "released": "2024-08-06"
+    },
+    {
+     "id": "mistralai/mistral-large-2407",
+     "context": 131072,
+     "modalities": [
+      "text",
+      "pdf"
+     ],
+     "released": "2024-07-24"
+    },
+    {
+     "id": "meta-llama/llama-3.1-8b-instruct",
+     "context": 131072,
+     "modalities": [
+      "text"
+     ],
+     "released": "2024-07-23"
+    },
+    {
+     "id": "meta-llama/llama-3.1-70b-instruct",
+     "context": 131072,
+     "modalities": [
+      "text"
+     ],
+     "released": "2024-07-23"
+    },
+    {
+     "id": "openai/gpt-4o-mini-fast",
+     "context": 128000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "released": "2024-07-18"
+    },
+    {
+     "id": "openai/gpt-4o-mini-2024-07-18",
+     "context": 128000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "released": "2024-07-18"
+    },
+    {
+     "id": "openai/gpt-4o-mini",
+     "context": 128000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "released": "2024-07-18"
+    },
+    {
+     "id": "mistralai/mistral-nemo",
+     "context": 131072,
+     "modalities": [
+      "text"
+     ],
+     "released": "2024-07-18"
+    },
+    {
+     "id": "google/gemma-2-27b-it",
+     "context": 8192,
+     "modalities": [
+      "text"
+     ],
+     "released": "2024-07-13"
+    },
+    {
+     "id": "mistralai/codestral",
+     "context": 128000,
+     "modalities": [
+      "text"
+     ],
+     "released": "2024-05-29"
+    },
+    {
+     "id": "openai/gpt-4o-fast",
+     "context": 128000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "released": "2024-05-13"
+    },
+    {
+     "id": "openai/gpt-4o-2024-05-13",
+     "context": 128000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "released": "2024-05-13"
+    },
+    {
+     "id": "openai/gpt-4o",
+     "context": 128000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "released": "2024-05-13"
+    },
+    {
+     "id": "mistralai/mixtral-8x22b-instruct",
+     "context": 65536,
+     "modalities": [
+      "text",
+      "pdf"
+     ],
+     "released": "2024-04-17"
+    },
+    {
+     "id": "mistralai/mistral-large",
+     "context": 128000,
+     "modalities": [
+      "text",
+      "pdf"
+     ],
+     "released": "2024-02-26"
+    },
+    {
+     "id": "qwen/qwen-plus",
+     "context": 1000000,
+     "modalities": [
+      "text"
+     ],
+     "released": "2024-01-25"
+    },
+    {
+     "id": "openai/gpt-3.5-turbo-0613",
+     "context": 4095,
+     "modalities": [
+      "text",
+      "pdf"
+     ],
+     "released": "2024-01-25"
+    },
+    {
+     "id": "openai/gpt-4",
+     "context": 8191,
+     "modalities": [
+      "text",
+      "pdf"
+     ],
+     "released": "2023-11-06"
+    },
+    {
+     "id": "openai/gpt-3.5-turbo-16k",
+     "context": 16385,
+     "modalities": [
+      "text",
+      "pdf"
+     ],
+     "released": "2023-08-28"
+    },
+    {
+     "id": "gryphe/mythomax-l2-13b",
+     "context": 4096,
+     "modalities": [
+      "text"
+     ],
+     "released": "2023-08-10"
+    },
+    {
+     "id": "mancer/weaver",
+     "context": 8000,
+     "modalities": [
+      "text"
+     ],
+     "released": "2023-08-02"
+    },
+    {
+     "id": "undi95/remm-slerp-l2-13b",
+     "context": 6144,
+     "modalities": [
+      "text"
+     ],
+     "released": "2023-07-22"
+    },
+    {
+     "id": "kilo-auto/small",
+     "context": 262144,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "1970-01-01"
+    },
+    {
+     "id": "kilo-auto/frontier",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "pdf",
+      "reasoning"
+     ],
+     "released": "1970-01-01"
+    },
+    {
+     "id": "kilo-auto/free",
+     "context": 256000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "score": 50,
+     "released": "1970-01-01"
+    },
+    {
+     "id": "kilo-auto/efficient",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "1970-01-01"
+    },
+    {
+     "id": "kilo-auto/balanced",
+     "context": 1000000,
+     "modalities": [
+      "text",
+      "image",
+      "reasoning"
+     ],
+     "released": "1970-01-01"
+    }
+   ]
+  },
+  {
+   "id": "ovhcloud-ai-endpoints",
+   "name": "OVHcloud AI Endpoints",
+   "baseUrl": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
+   "keylessModelFilter": null,
+   "modelFilter": {
+    "exclude": "whisper|bge|tts|stable-diffusion|guard"
+   },
+   "models": [
+    {
+     "id": "qwen3.8-27b",
+     "context": 262000,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "score": 81,
+     "released": "2026-08-14"
+    },
+    {
+     "id": "qwen3.6-27b",
+     "context": 262000,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "score": 64,
+     "released": "2026-04-22"
+    },
+    {
+     "id": "qwen3.5-9b",
+     "context": 262000,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "score": 50,
+     "released": "2026-03-02"
+    },
+    {
+     "id": "qwen3.5-397b-a17b",
+     "context": 262000,
+     "modalities": [
+      "text",
+      "image",
+      "video",
+      "reasoning"
+     ],
+     "score": 58,
+     "released": "2026-02-16"
+    },
+    {
+     "id": "qwen3guard-gen-8b",
+     "context": 32768,
+     "modalities": [
+      "text"
+     ],
+     "released": "2026-01-22"
+    },
+    {
+     "id": "qwen3guard-gen-0.6b",
+     "context": 32768,
+     "modalities": [
+      "text"
+     ],
+     "released": "2026-01-22"
+    },
+    {
+     "id": "gpt-oss-20b",
+     "context": 131072,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "released": "2025-08-05"
+    },
+    {
+     "id": "gpt-oss-120b",
+     "context": 131000,
+     "modalities": [
+      "text",
+      "reasoning"
+     ],
+     "score": 45,
+     "released": "2025-08-05"
+    },
+    {
+     "id": "mistral-small-3.2-24b-instruct-2506",
+     "context": 131072,
+     "modalities": [
+      "image",
+      "text"
+     ],
+     "released": "2025-06-20"
+    },
+    {
+     "id": "mistral-small-3-2-24b-instruct",
+     "context": 128000,
+     "modalities": [
+      "text",
+      "image"
+     ],
+     "score": 47,
+     "released": "2025-06-20"
+    },
+    {
+     "id": "Qwen3-Embedding-8B",
+     "context": 32768,
+     "modalities": [
+      "text"
+     ],
+     "released": "2025-06-05"
+    },
+    {
+     "id": "qwen2.5-vl-72b-instruct",
+     "context": 32000,
+     "modalities": [
+      "text",
+      "image"
+     ],
+     "score": 46,
+     "released": "2025-01-26"
+    },
+    {
+     "id": "meta-llama-3_3-70b-instruct",
+     "context": 131000,
+     "modalities": [
+      "text"
+     ],
+     "score": 41,
+     "released": "2024-12-06"
+    },
+    {
+     "id": "whisper-large-v3-turbo",
+     "context": 448,
+     "modalities": [
+      "audio"
+     ],
+     "released": "2024-10-01"
+    },
+    {
+     "id": "bge-multilingual-gemma2",
+     "context": 8000,
+     "modalities": [
+      "text"
+     ],
+     "released": "2024-07-25"
+    },
+    {
+     "id": "bge-m3",
+     "context": 8192,
+     "modalities": [
+      "text"
+     ],
+     "released": "2024-01-30"
+    },
+    {
+     "id": "whisper-large-v3",
+     "context": 448,
+     "modalities": [
+      "audio"
+     ],
+     "released": "2023-11-06"
+    },
+    {
+     "id": "stable-diffusion-xl-base-v10"
+    },
+    {
+     "id": "nvr-tts-it-it"
+    },
+    {
+     "id": "nvr-tts-es-es"
+    },
+    {
+     "id": "nvr-tts-en-us"
+    },
+    {
+     "id": "nvr-tts-de-de"
+    }
+   ]
+  }
+ ]
+}

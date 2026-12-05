@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="StockReport.App/StockReport.App.csproj" />
+  <Project Path="StockReport.Core.Tests/StockReport.Core.Tests.csproj" />
+  <Project Path="StockReport.Core/StockReport.Core.csproj" />
+</Solution>

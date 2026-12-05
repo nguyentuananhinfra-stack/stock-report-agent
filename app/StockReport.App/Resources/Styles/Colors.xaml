@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<ResourceDictionary xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml">
+
+    <!-- Brand (same palette as the website) -->
+    <Color x:Key="Primary">#5B8CFF</Color>
+    <Color x:Key="PrimaryDark">#3F6FE8</Color>
+    <Color x:Key="Accent">#8B5CF6</Color>
+    <Color x:Key="Up">#16C784</Color>
+    <Color x:Key="Down">#EA3943</Color>
+    <Color x:Key="Warn">#F5A524</Color>
+    <Color x:Key="White">#FFFFFF</Color>
+
+    <!-- Dark -->
+    <Color x:Key="BgDark">#0A0F1C</Color>
+    <Color x:Key="SurfaceDark">#121A2B</Color>
+    <Color x:Key="Surface2Dark">#1A2438</Color>
+    <Color x:Key="BorderDark">#24304A</Color>
+    <Color x:Key="TextDark">#E6EAF2</Color>
+    <Color x:Key="MutedDark">#8A94A8</Color>
+
+    <!-- Light -->
+    <Color x:Key="BgLight">#F4F6FB</Color>
+    <Color x:Key="SurfaceLight">#FFFFFF</Color>
+    <Color x:Key="Surface2Light">#EEF2F8</Color>
+    <Color x:Key="BorderLight">#E1E7F0</Color>
+    <Color x:Key="TextLight">#0F172A</Color>
+    <Color x:Key="MutedLight">#64748B</Color>
+
+    <SolidColorBrush x:Key="PrimaryBrush" Color="{StaticResource Primary}" />
+    <LinearGradientBrush x:Key="BrandGradient" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="#5B8CFF" Offset="0" />
+        <GradientStop Color="#8B5CF6" Offset="1" />
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="HeroGradientDark" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="#1B2A52" Offset="0" />
+        <GradientStop Color="#2A1F55" Offset="1" />
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="HeroGradientLight" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="#E3EBFF" Offset="0" />
+        <GradientStop Color="#EEE5FF" Offset="1" />
+    </LinearGradientBrush>
+</ResourceDictionary>
