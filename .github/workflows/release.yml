@@ -66,14 +66,25 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
-      - name: Use the newest stable Xcode 26 (the one .NET 10 MAUI supports)
+      - name: Use a stable Xcode 26 that has the macOS SDK (what .NET 10 MAUI supports)
         run: |
-          ls -d /Applications/Xcode*.app
-          XCODE=$(ls -d /Applications/Xcode_26*.app | grep -iv -e beta -e rc | sort -V | tail -1)
-          if [ -z "$XCODE" ]; then XCODE=$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1); fi
-          echo "Using $XCODE"
-          sudo xcode-select -s "$XCODE/Contents/Developer"
+          echo "Default: $(xcode-select -p)"
+          ls -ld /Applications/Xcode*.app
+          XCODE=""
+          for X in $(ls -d /Applications/Xcode_26*.app | grep -iv -e beta -e rc | sort -rV); do
+            R=$(cd "$X" && pwd -P)
+            if [ -d "$R/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk" ]; then XCODE="$R"; break; fi
+            echo "Skip $X ($R): no macOS SDK"
+          done
+          if [ -n "$XCODE" ]; then
+            echo "Using $XCODE"
+            sudo xcode-select -s "$XCODE/Contents/Developer"
+          else
+            echo "No suitable Xcode_26 found; keeping the runner default"
+          fi
           xcodebuild -version
+          xcrun --sdk macosx --show-sdk-path
+          xcrun -f actool
 
       - uses: actions/setup-dotnet@v5
         with:
