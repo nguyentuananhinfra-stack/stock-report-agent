@@ -108,8 +108,11 @@ jobs:
 
       - name: Ad-hoc sign and zip
         run: |
-          APP=$(find StockReport.App/bin/Release/net10.0-maccatalyst -maxdepth 2 -name "*.app" -type d | head -1)
+          # The universal (arm64 + x86_64) app is at the top level; per-arch copies sit one level down.
+          APP=$(find StockReport.App/bin/Release/net10.0-maccatalyst -maxdepth 1 -name "*.app" -type d | head -1)
           echo "App: $APP"
+          lipo -archs "$APP"/Contents/MacOS/*
+          lipo -archs "$APP"/Contents/MacOS/* | grep -q arm64 && lipo -archs "$APP"/Contents/MacOS/* | grep -q x86_64 || { echo "::error::App is not universal"; exit 1; }
           codesign --force --deep --sign - --entitlements StockReport.App/Platforms/MacCatalyst/Entitlements.plist "$APP"
           mkdir -p ../dist
           ditto -c -k --keepParent "$APP" ../dist/StockReportAgent-macOS.zip
