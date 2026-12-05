@@ -66,9 +66,11 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
-      - name: Use the newest Xcode on the runner
+      - name: Use the newest stable Xcode 26 (the one .NET 10 MAUI supports)
         run: |
-          XCODE=$(ls -d /Applications/Xcode_*.app | sort -V | tail -1)
+          ls -d /Applications/Xcode*.app
+          XCODE=$(ls -d /Applications/Xcode_26*.app | grep -iv -e beta -e rc | sort -V | tail -1)
+          if [ -z "$XCODE" ]; then XCODE=$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1); fi
           echo "Using $XCODE"
           sudo xcode-select -s "$XCODE/Contents/Developer"
           xcodebuild -version
@@ -81,12 +83,17 @@ jobs:
         run: dotnet workload install maui-maccatalyst
 
       - name: Build universal app
-        run: >
-          dotnet publish StockReport.App/StockReport.App.csproj
-          -f net10.0-maccatalyst -c Release
-          -p:AppTfm=net10.0-maccatalyst
-          -p:CreatePackage=false
-          -p:EnableCodeSigning=false
+        run: |
+          set -o pipefail
+          dotnet publish StockReport.App/StockReport.App.csproj \
+            -f net10.0-maccatalyst -c Release \
+            -p:AppTfm=net10.0-maccatalyst \
+            -p:CreatePackage=false \
+            -p:EnableCodeSigning=false 2>&1 | tee build.log || {
+              # Surface the real errors as annotations (logs need sign-in to read).
+              grep -E "error|Error" build.log | grep -v "0 Error" | sort -u | head -20 | sed 's/^/::error::/'
+              exit 1
+            }
 
       - name: Ad-hoc sign and zip
         run: |
